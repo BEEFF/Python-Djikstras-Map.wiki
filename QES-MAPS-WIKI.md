@@ -1,4 +1,3 @@
-# Welcome to the QES_MAPS wiki!
 
 ### We like to party, we like, we like to party. 
 
